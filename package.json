@@ -1,0 +1,50 @@
+{
+  "name": "apifyintel",
+  "version": "1.0.0",
+  "description": "Official Node.js/TypeScript SDK for the ApifyIntel API — discover, analyze, and monitor Apify actors programmatically.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "apifyintel",
+    "apify",
+    "actors",
+    "web-scraping",
+    "scraper",
+    "analytics",
+    "market-intelligence",
+    "api",
+    "sdk"
+  ],
+  "author": "SIÁN Agency (https://www.sian-agency.online)",
+  "license": "MIT",
+  "homepage": "https://apifyintel.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rara-cyber/apifyintel-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rara-cyber/apifyintel-js/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  }
+}
