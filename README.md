@@ -1,6 +1,6 @@
 # ApifyIntel Node.js SDK
 
-Official Node.js/TypeScript client for [ApifyIntel](https://apifyintel.com) — discover, analyze, and monitor 3,000+ Apify actors with historical data and market intelligence.
+Official Node.js/TypeScript client for [ApifyIntel](https://apifyintel.com) — compare Apify Actors, view historical data and track market trends.
 
 [![npm version](https://img.shields.io/npm/v/apifyintel)](https://www.npmjs.com/package/apifyintel)
 [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
@@ -28,6 +28,23 @@ console.log(detail.data.actor.actorScore)
 ```
 
 > No API key required for public endpoints. Browse actors at [apifyintel.com](https://apifyintel.com).
+
+### Monitor an Actor
+
+Use the ID from a search result to check its score and available history. Save this small record on each run to compare changes over time.
+
+```ts
+const first = actors[0]
+if (first) {
+  const { data } = await ai.getActor(first.id)
+  console.log({
+    id: data.actor.id,
+    score: data.actor.actorScore,
+    updated: data.actor.scoreCalculatedAt,
+    snapshots: data.snapshotCount,
+  })
+}
+```
 
 ## Usage
 
